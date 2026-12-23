@@ -1,62 +1,308 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samir Mohamed | .NET Backend Developer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Samir Mohamed Hamed, Backend .NET Developer</title>
+  <meta name="description" content="Backend .NET developer in Cairo. I build ASP.NET and SQL Server systems for payments, stock and clinics, with a focus on correct numbers, performance and automated tests.">
+  <meta name="theme-color" content="#ffb71b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Samir Mohamed Hamed, Backend .NET Developer">
+  <meta property="og:description" content="ASP.NET and SQL Server systems for payments, stock and clinics.">
+  <!-- Change this address if the site is published somewhere else -->
+  <meta property="og:image" content="https://samirmohamedhamed.github.io/samir-portfolio/assets/img/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-    <header class="header">
-        <div class="profile-img-container">
-            <img src="images/profile.jpg" alt="Samir Mohamed" class="profile-img">
-        </div>
-        <h1>Samir Mohamed</h1>
-        <p>Junior .NET Backend Developer</p>
-        <p>C# | ASP.NET Core | Web APIs | SQL Server | Entity Framework</p>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <nav class="nav">
-        <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
-        <a href="about.html"><i class="fas fa-user"></i> About</a>
-        <a href="projects.html"><i class="fas fa-code"></i> Projects</a>
-        <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+  <header class="hero" id="top">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="nav-name" href="#top" translate="no">Samir Mohamed Hamed</a>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
 
-    <main class="container">
-        <div class="card">
-            <h2><i class="fas fa-laptop-code"></i> Welcome</h2>
-            <p>Welcome to my portfolio! I'm a passionate .NET Backend Developer specializing in building robust and scalable backend systems.</p>
-            <p>With expertise in C#, ASP.NET Core, SQL Server, and RESTful APIs, I create efficient and maintainable solutions.</p>
-            <a href="projects.html" class="btn-primary">View My Projects</a>
-        </div>
+    <div class="hero-text wrap">
+      <h1>I build .NET backends that get the numbers right.</h1>
+      <div class="hero-side">
+        <p>Backend .NET developer in Cairo, working with C#, ASP.NET and SQL Server. Most recently I built finance features for Manhaj, a Saudi <span class="nb">e-learning</span> platform.</p>
+        <p class="actions">
+          <a class="btn btn-solid" href="#work">See the work</a>
+          <a class="btn" href="assets/Samir-Mohamed-Hamed-CV.pdf" download>Download CV (PDF)</a>
+        </p>
+      </div>
+    </div>
 
-        <div class="card">
-            <h2><i class="fas fa-bolt"></i> Quick Skills</h2>
-            <div class="tech-stack">
-                <span class="tech-tag">C#</span>
-                <span class="tech-tag">ASP.NET Core</span>
-                <span class="tech-tag">SQL Server</span>
-                <span class="tech-tag">Entity Framework</span>
-                <span class="tech-tag">REST APIs</span>
-                <span class="tech-tag">Git</span>
-                <span class="tech-tag">Docker</span>
-                <span class="tech-tag">LINQ</span>
+    <figure class="trips wrap" id="trips">
+      <div class="trips-stage">
+        <span class="trips-end">Web request</span>
+        <svg class="trips-lines" viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <g class="kept">
+            <path d="M0 130C300 130 200 22 500 22S700 130 1000 130"/>
+            <path d="M0 130C300 130 200 58 500 58S700 130 1000 130"/>
+            <path d="M0 130C300 130 200 94 500 94S700 130 1000 130"/>
+            <path d="M0 130H1000"/>
+            <path d="M0 130C300 130 200 166 500 166S700 130 1000 130"/>
+            <path d="M0 130C300 130 200 202 500 202S700 130 1000 130"/>
+            <path d="M0 130C300 130 200 238 500 238S700 130 1000 130"/>
+          </g>
+        </svg>
+        <span class="trips-end">SQL Server</span>
+      </div>
+      <figcaption>
+        <div class="switch" role="group" aria-label="Show the database calls" hidden>
+          <button type="button" data-state="before" aria-pressed="false">Before: about 140</button>
+          <button type="button" data-state="after" aria-pressed="true">After: 7</button>
+        </div>
+        <p>Database round trips for one request on Manhaj, before and after I moved it to batch loading. Each line is one trip.</p>
+      </figcaption>
+    </figure>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title">Work</h2>
+
+        <article class="project project-lead" aria-labelledby="p-manhaj">
+          <header>
+            <h3 id="p-manhaj">Manhaj, finance for an e-learning platform</h3>
+            <p class="stack">ASP.NET MVC (.NET Framework), Entity Framework, SQL Server, SignalR, Hangfire</p>
+            <p class="links"><a href="https://manhajedu.com" rel="noopener">Visit manhajedu.com</a></p>
+          </header>
+          <dl class="case">
+            <div>
+              <dt>Problem</dt>
+              <dd>The platform sells packages and courses through online and manual payments. Accountants needed one place to see that money, without any change to the reports they already relied on.</dd>
             </div>
+            <div>
+              <dt>My role</dt>
+              <dd>Backend .NET developer at Tafaseel for Financial Consulting &amp; IT, on a remote contract from November&nbsp;2025 to December&nbsp;2026.</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>
+                <ul>
+                  <li>Built a sales and revenue report, a financial profile for each student and one ledger of all transactions.</li>
+                  <li>Integrated the payment gateway for purchases, and a video SDK for live and recorded sessions.</li>
+                  <li>Replaced repeated queries with batch loading, and kept a safe fallback path.</li>
+                  <li>Set rules for money: an unknown amount is never shown as zero, currencies are never mixed, and each sale is one row.</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>Round trips per request went <mark>from about 140 to 7</mark>. Reconciliation checks prove that the new totals match the existing reports exactly, and the work shipped in small commits backed by a suite of more than 1,500 automated tests.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="project" aria-labelledby="p-medstore">
+          <header>
+            <h3 id="p-medstore">MedStore, a medical supplies store</h3>
+            <p class="stack">.NET&nbsp;10 Web API, EF Core, SQL Server, Angular, JWT</p>
+            <p class="links">
+              <a href="https://medstore-samir.runasp.net" rel="noopener">Open the live demo</a>
+              <a href="https://github.com/Samirmohamedhamed/MedStore" rel="noopener">Read the code on GitHub</a>
+            </p>
+          </header>
+          <div class="shots shots-three">
+            <figure>
+              <a href="assets/img/medstore-pos.webp"><img src="assets/img/medstore-pos.webp" srcset="assets/img/medstore-pos-800.webp 800w, assets/img/medstore-pos.webp 1600w" sizes="(min-width: 60rem) 52rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="MedStore cashier screen in Arabic with four items on the invoice, payment methods and the product grid"></a>
+              <figcaption>Cashier, with barcode entry and split payments</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/img/medstore-store.webp"><img class="crop-end" src="assets/img/medstore-store.webp" srcset="assets/img/medstore-store-800.webp 800w, assets/img/medstore-store.webp 1600w" sizes="(min-width: 60rem) 26rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="MedStore public storefront in Arabic with a search box and a list of items available now"></a>
+              <figcaption>Public store, showing what is on the shelf</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/img/medstore-expiry.webp"><img src="assets/img/medstore-expiry.webp" srcset="assets/img/medstore-expiry-800.webp 800w, assets/img/medstore-expiry.webp 1600w" sizes="(min-width: 60rem) 26rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="MedStore expiry report in Arabic listing each batch with its expiry date and days left"></a>
+              <figcaption>Expiry report, batch by batch</figcaption>
+            </figure>
+          </div>
+          <dl class="case">
+            <div>
+              <dt>Problem</dt>
+              <dd>A medical supplies shop sells the same stock at the counter and online. The last piece can be sold twice, and items expire batch by batch.</dd>
+            </div>
+            <div>
+              <dt>My role</dt>
+              <dd>Solo personal project, full stack, built with AI assistance (Claude).</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>
+                <ul>
+                  <li>Used SQL Server transactions and row locks, so a cashier and an online reservation cannot take the same item.</li>
+                  <li>Tracked stock by batch: the first to expire is sold first, and expired batches are blocked.</li>
+                  <li>Recorded every quantity change in a stock ledger that is only ever added to.</li>
+                  <li>Built the cashier, returns, shifts, equipment rental, permissions and an audit log.</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>The store and the staff dashboard are online as a demo. A sale at the counter updates online availability in real time, and I checked the indexes against a test database of 200,000 invoices.</dd>
+            </div>
+          </dl>
+          <p class="note">The demo runs on a free plan, so the first page may take a few seconds. The screenshots use sample data.</p>
+        </article>
+
+        <article class="project project-split" aria-labelledby="p-dental">
+          <header>
+            <h3 id="p-dental">Dental clinic system, one app for many clinics</h3>
+            <p class="stack">.NET&nbsp;10 Web API, EF Core, SQL Server, Angular&nbsp;22</p>
+            <p class="links"><a href="https://dr-mohamed-dental.runasp.net/site" rel="noopener">Open the clinic’s public page</a> <span class="status">Trial version, in development</span></p>
+          </header>
+          <div class="shots">
+            <figure>
+              <a href="assets/img/dental-chart.webp"><img src="assets/img/dental-chart.webp" srcset="assets/img/dental-chart-800.webp 800w, assets/img/dental-chart.webp 1600w" sizes="(min-width: 60rem) 38rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="A test patient’s file in Arabic with an allergy warning and an interactive tooth chart"></a>
+              <figcaption>Tooth chart, with the allergy warning at the top of the file</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/img/dental-account.webp"><img src="assets/img/dental-account.webp" srcset="assets/img/dental-account-800.webp 800w, assets/img/dental-account.webp 1600w" sizes="(min-width: 60rem) 38rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="A test patient’s account in Arabic showing the amount owed, one payment and two invoices"></a>
+              <figcaption>Patient account, with payments and invoices</figcaption>
+            </figure>
+          </div>
+          <dl class="case">
+            <div>
+              <dt>Problem</dt>
+              <dd>Reception, the dentist and the owner need the same patient file, but not the same rights. And no clinic may ever see another clinic’s patients.</dd>
+            </div>
+            <div>
+              <dt>My role</dt>
+              <dd>Solo project, full stack, built with AI assistance (Claude).</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>
+                <ul>
+                  <li>Isolated each clinic’s data in one shared database. The clinic comes from the login token, never from the request.</li>
+                  <li>Built the tooth chart, treatment plans, visits, prescriptions, X-ray files, invoices and payments.</li>
+                  <li>Locked issued invoices. A correction is a credit note, and chart history is never overwritten.</li>
+                  <li>Enforced permissions in the API and logged changes to clinic records.</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>A trial version is online: the clinic’s public page is open to everyone, and the staff screens are behind a sign-in. Integration tests use a real SQL Server database.</dd>
+            </div>
+          </dl>
+          <p class="note">The patients shown are test records.</p>
+        </article>
+
+        <article class="project project-split project-flip" aria-labelledby="p-renova">
+          <header>
+            <h3 id="p-renova">Renova Dent, a clinic website its staff can edit</h3>
+            <p class="stack">ASP.NET Core on .NET&nbsp;10, EF Core, SQL Server, Angular&nbsp;22 with server rendering</p>
+            <p class="links"><a href="https://renova-dent.runasp.net/" rel="noopener">Open the live demo</a> <span class="status">Sample content</span></p>
+          </header>
+          <div class="shots">
+            <figure>
+              <a href="assets/img/renova-services.webp"><img class="crop-end" src="assets/img/renova-services.webp" srcset="assets/img/renova-services-800.webp 800w, assets/img/renova-services.webp 1600w" sizes="(min-width: 60rem) 38rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="Renova Dent services page in Arabic with category filters and service cards"></a>
+              <figcaption>Public services page</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/img/renova-admin.webp"><img src="assets/img/renova-admin.webp" srcset="assets/img/renova-admin-800.webp 800w, assets/img/renova-admin.webp 1600w" sizes="(min-width: 60rem) 38rem, (min-width: 40rem) 92vw, 148vw" width="1600" height="1000" loading="lazy" alt="Renova Dent admin panel in Arabic listing services with switches to show or hide each one"></a>
+              <figcaption>The same services in the admin panel</figcaption>
+            </figure>
+          </div>
+          <dl class="case">
+            <div>
+              <dt>Problem</dt>
+              <dd>A dental center with several branches has services, doctors, offers and jobs that keep changing. Its staff should update them without a developer.</dd>
+            </div>
+            <div>
+              <dt>My role</dt>
+              <dd>Solo project, full stack, built with AI assistance (Claude).</dd>
+            </div>
+            <div>
+              <dt>What I did</dt>
+              <dd>
+                <ul>
+                  <li>Built the API with Clean Architecture, and one shared base for managing 14 types of content.</li>
+                  <li>Made sign-in sessions renew safely when two tabs refresh at the same moment.</li>
+                  <li>Kept applicants’ CVs in private storage, and cleaned rich text before saving it.</li>
+                  <li>Built server rendering and a sitemap for search. The demo runs on a simpler host, without them.</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>The public site is online as a demo, with the admin panel behind a sign-in and unit and integration tests in the code. The text, figures and contact details on it are samples.</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="exp-title">
+      <div class="wrap experience-grid">
+        <div class="portrait">
+          <img src="assets/img/samir.webp" width="640" height="732" loading="lazy" alt="Portrait of Samir Mohamed Hamed in a navy suit">
         </div>
-    </main>
+        <div>
+          <h2 id="exp-title">Experience</h2>
+          <ol class="jobs">
+            <li>
+              <h3>Backend .NET Developer, Tafaseel for Financial Consulting &amp; IT</h3>
+              <p class="when"><time datetime="2025-11">November 2025</time> to <time datetime="2026-12">December 2026</time>. Remote contract, Nasr City, Cairo.</p>
+              <p>Backend features and finance modules for the <a href="#p-manhaj">Manhaj e-learning platform</a>.</p>
+            </li>
+            <li>
+              <h3>.NET Backend Trainee, EraaSoft</h3>
+              <p class="when"><time datetime="2024-12">December 2024</time> to <time datetime="2025-06">June 2025</time>. Cairo, Egypt.</p>
+              <p>Web applications and APIs with ASP.NET Core and EF Core, sign-in with ASP.NET Identity and JWT, and team work with Git.</p>
+            </li>
+            <li>
+              <h3>Bachelor of Computer Science, Zagazig University</h3>
+              <p class="when"><time datetime="2023">2023</time>. Faculty of Computers &amp; Information.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
 
-    <footer class="footer">
-        <p>&copy; <span id="current-year">2025</span> Samir Mohamed | Backend Developer Portfolio</p>
-        <p>Email: samirmohammedhamed@gmail.com | Phone: +20 1026219348</p>
-    </footer>
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills</h2>
+        <dl>
+          <div><dt>Languages</dt><dd>C#, LINQ, SQL, JavaScript</dd></div>
+          <div><dt>Frameworks</dt><dd>ASP.NET MVC and Core, Web API, Entity Framework, EF Core, Identity, SignalR, Hangfire</dd></div>
+          <div><dt>Databases</dt><dd>SQL Server, relational design, query optimization and performance tuning</dd></div>
+          <div><dt>Architecture</dt><dd>OOP, SOLID, Clean Architecture, <span class="nb">3-Tier</span>, Repository and Unit of Work, Dependency Injection</dd></div>
+          <div><dt>Quality</dt><dd>Unit, contract and reconciliation tests, safe incremental delivery</dd></div>
+          <div><dt>Security</dt><dd>JWT authentication, <span class="nb">role-based</span> authorization</dd></div>
+          <div><dt>Integrations</dt><dd>Payment gateways, video SDKs</dd></div>
+          <div><dt>Tools</dt><dd>Git, GitHub, Swagger, Postman, Visual Studio, HTML, CSS, Bootstrap</dd></div>
+          <div><dt>Spoken</dt><dd>Arabic (native), English (good)</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
 
-    <script src="js/script.js"></script>
-    <script>
-        // Update current year
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-    </script>
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>Have a backend that needs to add up? Write to me.</h2>
+      <p class="mail" translate="no"><a href="mailto:samirmohammedhamed@gmail.com">samirmohammedhamed@gmail.com</a></p>
+      <ul>
+        <li><a href="tel:+201026219348">+20&nbsp;102&nbsp;621&nbsp;9348</a></li>
+        <li><a href="https://www.linkedin.com/in/samir-mohamed-dotnet" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Samirmohamedhamed" rel="noopener">GitHub</a></li>
+        <li><a href="assets/Samir-Mohamed-Hamed-CV.pdf" download>Download CV (PDF)</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
 </body>
 </html>
