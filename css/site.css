@@ -304,6 +304,9 @@ mark { padding: 0.05em 0.15em; margin-inline: -0.15em; color: inherit; backgroun
   .motion .case li:nth-child(2), .motion .jobs li > :nth-child(2) { --wait: 0.09s; }
   .motion .case li:nth-child(3), .motion .jobs li > :nth-child(3) { --wait: 0.18s; }
   .motion .case li:nth-child(4) { --wait: 0.27s; }
+  .motion .case li:nth-child(5) { --wait: 0.36s; }
+  .motion .case li:nth-child(6) { --wait: 0.45s; }
+  .motion .case li:nth-child(7) { --wait: 0.54s; }
 
   .motion mark { transition: background-size 0.8s 0.45s var(--ease); }
   .motion .wait mark { background-size: 0 100%; }
